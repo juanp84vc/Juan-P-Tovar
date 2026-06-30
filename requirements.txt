@@ -1,0 +1,12 @@
+streamlit>=1.35
+pandas>=2.0
+numpy>=1.24
+plotly>=5.20
+python-dateutil>=2.8
+# pyarrow (opcional - solo si usas st.dataframe en vez de render_df_table)
+# Si quieres tablas nativas más adelante, instala con: pip install pyarrow
+
+# Esta es la versión LITE del MVP (sin scikit-learn)
+# Para la versión completa con Random Forest / Prophet agrega:
+# scikit-learn>=1.3
+# prophet>=1.1   # (puede necesitar pasos extra en Mac Apple Silicon)
